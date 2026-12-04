@@ -21,6 +21,9 @@ All notable changes to this project are recorded here. The format follows
   `reports/`, `CLAUDE.md`, `docs/session-log.md` and `docs/roadmap.md` are no longer tracked
   and are now gitignored, and the README no longer has an AI-use section or links to those
   folders. The git history and the 0.1.0 and 0.1.1 archives still contain them.
+- `.github/dependabot.yml`: Dependabot no longer opens pull requests. Action versions are
+  updated by hand, still pinned to full commit SHAs, and the comment at the top of `ci.yml`
+  says so.
 
 ### Changed
 - The README links the live demo on Hugging Face Spaces and its per-screen statistics dataset.

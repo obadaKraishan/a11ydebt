@@ -37,8 +37,7 @@ uv run ruff check . && uv run ruff format --check .
 
 ## AI assistance
 AI-assisted contributions are welcome on these terms:
-- **Disclose it.** Keep the assistant's `Co-Authored-By:` trailer on the commits, or say in the
-  pull request which parts were AI-assisted.
+- **Disclose it.**
 - **Own it.** You have read and understood every line you submit, and you are responsible for
   its correctness.
 - **No model output in the numbers.** No language model produces any count or interval in the
